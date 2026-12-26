@@ -1,0 +1,4 @@
+Dataset,Role,Samples,Genes/Probes,Survival Available,Status
+TCGA-TNBC (Discovery),Discovery / Training,116,17815,Yes (OS complete),Ready for analysis
+GSE58812,External Validation,107,54675,Pending (Week 6),Expression ready
+GSE21653,External Validation,266,54613,Pending (Week 6),Expression ready
